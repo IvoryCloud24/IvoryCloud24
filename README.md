@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello world, I'm IvoryCloud24 🧪
 
-<!--
-**IvoryCloud24/IvoryCloud24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Studying algorithms
 
-Here are some ideas to get you started:
+> Hey all — Mobile developer • C# • learning Lithuanian & Ukrainian • retro computing 📷 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Native Slovak, learning Dutch
+- 🔭 Currently building a browser extension
+- 🌱 Learning Swedish and Indonesian
+- ⚡ My side projects have side projects.
+- databases
+- Python
+- Linux
